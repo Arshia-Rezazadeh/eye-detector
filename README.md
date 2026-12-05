@@ -274,9 +274,9 @@ At the end of a session the program prints the number of processed frames, the c
 ## 👥 Authors
 
 - **Arshia Rezazadeh** – [@Arshia-Rezazadeh](https://github.com/Arshia-Rezazadeh)
-- **Teammate Name** – [@teammate-username](https://github.com/teammate-username)
+- **Kasra Abdi** – [@Kasraabdi](https://github.com/Kasraabdi)
 
-Developed as a Machine Learning course project.
+Designed and built together as equal co-authors for a Machine Learning course project.
 
 ---
 
